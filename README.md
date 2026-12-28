@@ -24,7 +24,7 @@ Today, my focus sits at the intersection of:
 
 ### 🌐 Connect & Read My Work
 - **Website:** [samansabery.com](https://samansabery.com) *(replace with your domain when live)*
-- **LinkedIn:** [Saman Sabery](https://linkedin.com/in/your-profile)
+- **LinkedIn:** [Saman Sabery](https://linkedin.com/in/saman_sabery)
 - **Persian Blog (Virgool / ویرگول):** [سامان صابری در ویرگول](https://virgool.io/@samansabery)
 
 ---
